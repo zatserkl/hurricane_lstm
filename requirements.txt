@@ -1,0 +1,8 @@
+# Python dependencies for hurricane_lstm
+numpy
+pandas
+torch
+scikit-learn
+matplotlib
+geopy
+pytest
